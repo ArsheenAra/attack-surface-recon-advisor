@@ -1,0 +1,14 @@
+=== ATTACK SURFACE & THREAT ADVISORY REPORT ===
+Generated: 2026-12-04 11:49:38.509207
+Target: 127.0.0.1
+Web Status: No active HTTP service detected
+Open Ports: None detected
+Threat Advisory & Remediation:
+- [LOW RISK] No high-risk administrative or database ports detected.
+--------------------------------------------------
+Target: scanme.nmap.org
+Web Status: Online (HTTP 200)
+Open Ports: [22, 80]
+Threat Advisory & Remediation:
+- [MEDIUM RISK] Port 22 (SSH) is open: Restrict access to trusted IP addresses via firewall.
+--------------------------------------------------
